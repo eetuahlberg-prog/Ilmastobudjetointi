@@ -1,79 +1,74 @@
-# Sopeutumisen työkalut
+# Ilmastobudjetti
 
-**Sopeutumisen työkalut** on Pohjois-Karjalan maakuntaliiton Ilmastovisio-hankkeessa toteutettu verkkosivusto kuntien ja yritysten ilmastonmuutokseen sopeutumisen tueksi. Yhteiseltä aloitussivulta pääsee kahteen itsenäiseen arviointi- ja suunnittelutyökaluun.
+**Versio 1.2.1** · Pohjois-Karjalan maakuntaliitto
 
-> Työkalut auttavat kuntia ja yrityksiä tunnistamaan omaan toimintaansa vaikuttavia ilmastoriskejä ja löytämään käytännön toimenpiteitä niihin varautumiseksi.
+[Avaa verkkotyökalu](https://eetuahlberg-prog.github.io/Ilmastobudjetointi/)
 
-## Sisältö
+Ilmastobudjetti on Ilmastovisio-hankkeessa kehitetty verkkotyökalu kuntien ilmastobudjetoinnin valmisteluun ja päästökehityksen seurantaan. Työkalu perustuu Pohjois-Karjalan kunnille laadittuun ilmastobudjetoinnin malliin.
 
-| Työkalu | Käyttötarkoitus | Osoite sivustolla |
-| --- | --- | --- |
-| **Kunnille** | Kunnan sopeutumistarpeiden kartoittaminen ja tilanteeseen sopivien toimenpiteiden kokoaminen suunnitelmaksi. Toimenpidepohja perustuu Pohjois-Karjalan ilmastonmuutokseen sopeutumisen tiekarttaan ja seutukuntaliitteeseen (2025). | [`/kunta/`](kunta/) |
-| **Yrityksille** | Yrityksen sää- ja ilmastoriippuvuuksien, liiketoimintaan vaikuttavien riskien ja nykyisen varautumisen arviointi sekä ensitoimien kokoaminen toimintalistaksi. | [`/yritys/`](yritys/) |
+## Käyttötarkoitus
 
-Kuntien työkalusta voi viedä suunnitelman teksti- tai CSV-tiedostona ja tulostaa sen PDF:ksi. Yritystyökalusta voi tallentaa toimintalistan Excel-, teksti- tai PDF-muodossa. Molemmissa työkaluissa on esimerkkitilanne kokeilua varten. Yritystyökalun versio on **1.2**, ja sen toimialavalinnan ehdotukset voidaan päivittää vaihtamalla toimialaa tai palauttamalla oletusehdotukset.
+- Tarkastele Pohjois-Karjalan 13 kunnan, koko maakunnan tai Excelistä tuodun muun kunnan päästökehitystä.
+- Muodosta lineaarinen päästöbudjetti valitulla lähtövuodella, tavoitevuodella ja vähennystavoitteella. Voit määritellä myös sektorikohtaiset tavoitteet.
+- Vertaa päästöjen toteumaa tavoiteuraan, tarkastele sektoritaulukoita ja kaavioita sekä muodosta raportti.
+- Päivitä päästöaineisto Syken Excel-tiedostoista. Lataa taulukoita Excel- ja CSV-muodossa, kaavioita PNG-kuvina ja raportteja selaimen tulostustoiminnolla PDF-tiedostoina.
 
-## Käyttö ja tietojen käsittely
+Työkalu käsittelee ilmastobudjetin päästöosuutta. Siinä ei kirjata toimenpiteitä, investointeja tai talousarvion kustannuksia.
 
-Sivusto toimii selaimessa ilman kirjautumista. Käyttäjän vastauksia ei lähetetä palvelimelle tai tallenneta tietokantaan. Arvion tiedot säilyvät vain kyseisen työkalun avoimessa selainistunnossa: sivun sulkeminen, päivittäminen tai paluu aloitussivulle hävittää keskeneräiset tiedot. Suunnitelma tai toimintalista kannattaa siis tallentaa ennen poistumista.
+## Käyttö
 
-Työkalut tukevat alustavaa arviointia ja toimenpiteiden valmistelua. Ne eivät korvaa yksityiskohtaista, kohdekohtaista ilmastoriskien selvitystä tai asiantuntija-arviota.
+1. Valitse alue ja talousarviovuosi.
+2. Avaa **Asetukset ja aineisto**. Tarkista kunnan päätetty ilmastotavoite, lähtövuosi, tavoitevuosi ja vähennystavoite. Merkitse asetukset tarkistetuiksi. Pohjois-Karjalan kuntien päästötiedot ovat valmiina. Muulle kunnalle valitse **Muu kunta**, tuo sen Excel-tiedosto ja määrittele tavoitteet.
+3. Tarkastele yhteenvetoa ja sektorikohtaista päästöbudjettia. Kaavion vuosittaiset luvut ja kaikkien 13 sektorin toteumat voi avata taulukkona. Sektorin nimestä avautuu sektorikohtainen tarkastelu.
+4. Avaa **Raportti**. Valitse **Tulosta / tallenna PDF** ja selaimen tulostusvalikosta PDF, A4 vaaka ja taustagrafiikat. Tarvittaessa lataa myös Excel-, CSV- tai PNG-tiedostot.
+5. Säilytä muutokset **Lataa päivitetty data** -toiminnolla. Varmuuskopion voi palauttaa asetuksista.
 
-## Tekninen rakenne
+## Aineisto ja laskenta
 
-Sivusto on toteutettu tavallisilla HTML-, CSS- ja JavaScript-tiedostoilla. Erillistä sovelluspalvelinta, tietokantaa, kirjautumispalvelua tai ohjelmiston käännösvaihetta ei tarvita. Molemmat työkalut toimivat saman verkkotunnuksen alihakemistoissa ja käyttävät omia ohjelma- ja aineistotiedostojaan.
+Lähde: [Suomen ympäristökeskus / Hiilineutraalisuomi](https://paastot.hiilineutraalisuomi.fi/), Hinku-laskenta ilman päästöhyvityksiä. Käytettävä yksikkö on kt CO₂e (kilotonnia hiilidioksidiekvivalenttia). Viimeisin toteumavuosi näkyy tuloksissa.
 
-```text
-index.html                    Yhteinen aloitussivu
-style.css                     Aloitussivun ulkoasu
-assets/                       Aloitussivun kuvat ja logot
-kunta/                        Kuntien työkalu (HTML, CSS, JS, aineisto)
-yritys/                       Yritysten työkalu (HTML, CSS, JS, aineisto, Excel-vienti)
-shared/tool-header.css         Molempien työkalujen yhteinen ylätunniste ja huomautustyylit
-shared/typography.css          Molempien työkalujen yhteiset fonttikoot
-yritys/theme.css               Yritysten vihreä väriteema
-yritys/research/              Yritystyökalun lähdeaineisto ja testit
-GITHUB-JULKAISUOHJE.md        GitHub Pages -julkaisuohje
-TESTAUS.txt                   Julkaisun jälkeinen tarkistuslista
-.nojekyll                     GitHub Pages -asetustiedosto
-```
+Päästöbudjetti muodostuu lähtövuoden tallennetusta päästötasosta ja käyttäjän määrittämästä lineaarisesta vähennyksestä tavoitevuoteen. Pohjois-Karjalan kuntien 65 prosentin oletus on tekninen lähtöasetus, ei vahvistettu kuntakohtainen tavoite. Maakunnan toteumat ja tavoiteurat lasketaan kuntien summana; muun kunnan aineisto ei sisälly maakuntasummaan. Lähteen kokonaispäästö ja sektorisumma voivat poiketa pyöristysten vuoksi. Laskenta säilyttää tämän eron. Tavoiteura on suunnittelu- ja seurantaväline, ei päästöennuste.
 
-Aloitussivun ulkoasussa käytetään Pohjois-Karjalan, Ilmastovision ja Euroopan unionin tunnuksia sekä metsätaustakuvaa. Työkalujen yläpalkit jakavat saman HTML-rakenteen ja `shared/tool-header.css`-tyylitiedoston. Sivuston käyttöliittymä on suomenkielinen.
+Liikennevalot vertaavat viimeisimmän toteumavuoden päästöjä saman vuoden tavoiteuraan (myös sektoritavoitteiden vertailussa käytetään samaa rajaa):
 
-## Julkaisu ja ylläpito
+| Tila | Ehto |
+| --- | --- |
+| Vihreä | Toteuma on tavoiteuralla tai sen alapuolella. |
+| Keltainen | Toteuma ylittää tavoiteuran enintään 1 kt CO₂e. |
+| Punainen | Toteuma ylittää tavoiteuran yli 1 kt CO₂e. |
+| Harmaa | Vertailua ei voida tehdä. |
 
-Sivusto julkaistaan **yhtenä GitHub Pages -sivustona**. Julkaisun vaiheet on kuvattu tiedostossa **[GITHUB-JULKAISUOHJE.md](GITHUB-JULKAISUOHJE.md)**. Julkaisun toimivuuden tarkistamiseen on erillinen **[TESTAUS.txt](TESTAUS.txt)**.
+## Tietojen päivitys ja tallennus
 
-Aloitussivun sisältöä muokataan juurihakemiston `index.html`- ja `style.css`-tiedostoissa. Kuntien ja yritysten työkaluja päivitetään niiden omissa `kunta/`- ja `yritys/`-hakemistoissa. Tiedostonimet ovat osin samoja, mutta työkalujen ohjelmakoodi ja aineistot eivät ole keskenään vaihdettavia. Päivityksissä on säilytettävä myös työkalujen paluulinkit yhteiselle aloitussivulle. Yhteisen ylätunnisteen tyyliä muokataan `shared/tool-header.css`-tiedostossa.
+Lataa Syken päästöpalvelusta `.xlsx`-tiedosto valinnalla Hinku-laskenta ilman hyvityksiä. Työkalu lukee KHK-päästöt-välilehden. Pohjois-Karjalan kuntien aineistoja voi tuoda enintään 13 kerrallaan, muun kunnan aineistoja yhden kerrallaan. Tarkista esikatselu ennen hyväksymistä. Uuden päästöaineiston tuonti säilyttää tallennetun tavoiteuran; lähtötason voi tarvittaessa päivittää erikseen. Viimeisimmän lisäyksen tai tuonnin voi kumota.
 
-Yritystyökalun arviointimenetelmää, tietolähteitä ja rajauksia käsitellään tarkemmin dokumentissa **[Lähteet ja rakenne](yritys/research/LAHTEET-JA-RAKENNE.md)**.
+Sivusto toimii selaimessa ilman kirjautumista tai sovelluksen omaa tietokantaa. Tuodut aineistot ja asetukset käsitellään selaimessa. Muutokset tallentuvat selaimen paikalliseen tallennustilaan eivätkä automaattisesti päivity julkiseen aineistoon. Lataa JSON-varmuuskopio ennen selaintietojen poistamista, laitteen tai verkkotunnuksen vaihtamista. Tarkista varmuuskopion sisältö ennen mahdollista julkaisua; se voi sisältää käyttäjän lisäämää aineistoa.
+
+## Tekninen rakenne ja ylläpito
+
+Työkalu on staattinen HTML-, CSS- ja JavaScript-sovellus. Ulkoasu on tiedostossa `assets/styles.css`. Corbel, Segoe UI ja Arial ovat laitteella olevia fontteja; fontteja ei ladata Google Fontsista. Erillistä typografia- tai teematiedostoa ei tarvita.
+
+| Tiedosto tai kansio | Sisältö |
+| --- | --- |
+| `index.html` | Käyttöliittymä ja käyttöohje |
+| `assets/` | Tyylit ja tunnukset |
+| `src/app.js` | Käyttöliittymä ja tapahtumankäsittely |
+| `src/core.js`, `src/additions.js` | Laskenta, maakuntasummat ja liikennevalot |
+| `src/importer.js`, `src/custom.js`, `src/exports.js` | Tuonti, muun kunnan tiedot, kumoaminen ja vienti |
+| `data/dataset.json` | Julkaistu päästöaineisto ja tavoiteasetukset |
+| `data/source-audit.json` | Aineiston tekninen jäljitettävyys |
+| `vendor/` | Paikallinen JSZip 3.10.1 -kirjasto ja lisenssi |
+| `tests/`, `scripts/` | Automaattitestit ja paikallinen kehityspalvelin |
+| `saavutettavuus.html` | Saavutettavuusseloste ja palautekanava |
+
+Paikalliseen testaukseen tarvitaan Node.js (suositus 20 tai uudempi). Käynnistä repositorion juuresta `npm run dev` ja avaa selaimessa `http://localhost:4173/`. Suorita automaattitestit komennolla `npm test`. Tiedostoja ei tarvitse kääntää eikä sovellus vaadi npm-riippuvuuksien asentamista. Älä avaa repositorion `index.html`-tiedostoa suoraan tiedostona, koska moduulit ja aineiston lataus tarvitsevat HTTP-palvelimen.
+
+Julkaisu tapahtuu GitHub Pagesissa. Säilytä hakemistorakenne. Julkisen päästöaineiston päivityksessä tarkistetaan ja korvataan `data/dataset.json`. Käyttäjien aiemmat paikalliset tiedot säilyvät selaimessa; uusi julkaistu aineisto voidaan ottaa käyttöön asetuksista. Muutokset kuvataan tiedostossa `CHANGELOG.md` ja testauksen rajaukset tiedostossa `TESTAUS.md`.
+
+## Palaute ja saavutettavuus
+
+Eetu Ahlberg, Pohjois-Karjalan maakuntaliitto · [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi). Samasta osoitteesta voi kysyä työkalun käytöstä, antaa kehitysehdotuksia ja ilmoittaa saavutettavuuspuutteista. [Saavutettavuusseloste ja palaute](saavutettavuus.html). Tekninen itsearviointi ja havaitut korjaukset on dokumentoitu tiedostossa [SAAVUTETTAVUUSARVIOINTI.md](SAAVUTETTAVUUSARVIOINTI.md). Seloste perustuu itsearviointiin. Palvelun arvioidaan vastaavan suurilta osin saavutettavuusvaatimuksia; tiedostovientien saavutettavuus ja ruudunlukijoiden toimivuus kaikissa käyttötilanteissa eivät ole kattavasti varmistettuja. Seloste pidetään ajan tasalla.
 
 ## Toteutus ja rahoitus
 
-Sivusto on toteutettu Pohjois-Karjalan maakuntaliiton **Ilmastovisio – Uutta kasvua ilmastotyöllä Pohjois-Karjalaan** -hankkeessa. Hanketta rahoitetaan Euroopan unionin oikeudenmukaisen siirtymän rahastosta (JTF).
-
-## Vastuunrajaus
-
-Työkalu on tarkoitettu alustavan arvioinnin ja suunnittelun tueksi. Sisältö ja toimenpide-ehdotukset voivat sisältää virheitä tai puutteita, eivätkä ne korvaa asiantuntija-arviota. Käyttäjän tulee tarkistaa tietojen ajantasaisuus ja ehdotusten soveltuvuus ennen päätöksentekoa. Pohjois-Karjalan maakuntaliitto ei vastaa työkalun käyttöön perustuvien päätösten seurauksista lain sallimissa rajoissa.
-
-## Ulkoasu ja typografia
-
-Kaikilla kolmella sivulla on ensisijaisena fonttina **Corbel**. Sitä käytetään
-käyttäjän laitteelta; Corbel-fonttitiedostoja ei jaella sivuston mukana. Jos
-fonttia ei ole asennettu, selain käyttää Segoe UI-, Arial- tai muuta
-järjestelmäfonttia. Kuntien ja yritysten työkalut käyttävät samaa
-`shared/typography.css`-tiedostossa määriteltyä typografista asteikkoa
-(leipäteksti, pääotsikot, väliotsikot, kysymystekstit ja valikot).
-
-- Kuntien työkalun pääväri: Pohjois-Karjalan punainen `#E4003A`.
-- Yritysten työkalun pääväri: vihreä `#ADB150`, RGB 173, 177, 80;
-  annettu painovärimääritys CMYK 40/20/80/0 ja PMS 618 C. Näyttökäytössä
-  käytetään nimenomaan annettua RGB/HEX-arvoa.
-- Yritystyökalun pienissä teksteissä ja aktiivisissa valinnoissa käytetään
-  tummempaa vihreää, jotta tekstin ja käyttöliittymäelementtien kontrasti
-  säilyy. Yläpalkkien mitat ovat samat molemmissa työkaluissa.
-
-Yhteiset fonttikoot määritellään tiedostossa `shared/typography.css` ja
-yläpalkkien rakenne `shared/tool-header.css`-tiedostossa. Yritystyökalun
-väriteema on erillisessä `yritys/theme.css`-tiedostossa. Näihin tiedostoihin
-tehdyt muutokset heijastuvat työkaluun sivuston uudelleenjulkaisun jälkeen.
+Ilmastovisio – Uutta kasvua ilmastotyöllä Pohjois-Karjalaan -hanke, Pohjois-Karjalan maakuntaliitto. Työkalun kehittämistä on rahoitettu Euroopan unionin oikeudenmukaisen siirtymän rahastosta (JTF).

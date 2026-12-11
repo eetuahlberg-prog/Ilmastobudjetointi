@@ -1,0 +1,828 @@
+{
+  "areas": 14,
+  "layouts": [
+    {
+      "area": "pohjois-karjala",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "heinävesi",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "heinävesi",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "heinävesi",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "heinävesi",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "ilomantsi",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "ilomantsi",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "ilomantsi",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "ilomantsi",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "joensuu",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "joensuu",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "joensuu",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "joensuu",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "juuka",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "juuka",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "juuka",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "juuka",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kitee",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kitee",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kitee",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kitee",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kontiolahti",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kontiolahti",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kontiolahti",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "kontiolahti",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "lieksa",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "lieksa",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "lieksa",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "lieksa",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "liperi",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "liperi",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "liperi",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "liperi",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "nurmes",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "nurmes",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "nurmes",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "nurmes",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "outokumpu",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "outokumpu",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "outokumpu",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "outokumpu",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "polvijärvi",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "polvijärvi",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "polvijärvi",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "polvijärvi",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "rääkkylä",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "rääkkylä",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "rääkkylä",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "rääkkylä",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "yhteenveto",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "paastobudjetti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "raportti",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "asetukset",
+      "width": 1366,
+      "scroll": 1366
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "pohjois-karjala",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "heinävesi",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "heinävesi",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "heinävesi",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "heinävesi",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "ilomantsi",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "ilomantsi",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "ilomantsi",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "ilomantsi",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "joensuu",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "joensuu",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "joensuu",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "joensuu",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "juuka",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "juuka",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "juuka",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "juuka",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kitee",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kitee",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kitee",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kitee",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kontiolahti",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kontiolahti",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kontiolahti",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "kontiolahti",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "lieksa",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "lieksa",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "lieksa",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "lieksa",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "liperi",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "liperi",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "liperi",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "liperi",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "nurmes",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "nurmes",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "nurmes",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "nurmes",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "outokumpu",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "outokumpu",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "outokumpu",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "outokumpu",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "polvijärvi",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "polvijärvi",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "polvijärvi",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "polvijärvi",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "rääkkylä",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "rääkkylä",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "rääkkylä",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "rääkkylä",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "area": "tohmajärvi",
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "spacing": [
+    {
+      "route": "asetukset",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "route": "yhteenveto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "route": "yhteenveto expanded",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "route": "paastobudjetti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "route": "sector dialog",
+      "width": 286,
+      "scroll": 286
+    },
+    {
+      "route": "raportti",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "route": "raportti expanded",
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "keyboard": "Skip, nav, sector dialog Enter/Tab/Shift+Tab/Escape, return to opener passed",
+  "invalid_ax": "- spinbutton \"Päästövähennystavoite %\": \"101\"",
+  "ax_fields": [
+    {
+      "role": "status",
+      "name": "",
+      "description": "",
+      "properties": {
+        "live": "polite",
+        "atomic": true
+      }
+    },
+    {
+      "role": "status",
+      "name": "",
+      "description": "",
+      "properties": {
+        "live": "polite",
+        "atomic": true
+      }
+    },
+    {
+      "role": "combobox",
+      "name": "Maakunta tai kunta",
+      "description": "",
+      "properties": {
+        "invalid": "false"
+      }
+    },
+    {
+      "role": "spinbutton",
+      "name": "Talousarviovuosi",
+      "description": "Valitse laadittavan ilmastobudjetin vuosi.",
+      "properties": {
+        "invalid": "false"
+      }
+    },
+    {
+      "role": "alert",
+      "name": "",
+      "description": "",
+      "properties": {
+        "live": "assertive",
+        "atomic": true
+      }
+    },
+    {
+      "role": "status",
+      "name": "",
+      "description": "",
+      "properties": {
+        "live": "polite",
+        "atomic": true
+      }
+    },
+    {
+      "role": "combobox",
+      "name": "Lähtövuosi",
+      "description": "",
+      "properties": {
+        "invalid": "false"
+      }
+    },
+    {
+      "role": "spinbutton",
+      "name": "Tavoitevuosi",
+      "description": "",
+      "properties": {
+        "invalid": "false"
+      }
+    },
+    {
+      "role": "spinbutton",
+      "name": "Päästövähennystavoite %",
+      "description": "Vähennystavoitteen pitää olla 0–100 %.",
+      "properties": {
+        "invalid": "true"
+      }
+    },
+    {
+      "role": "combobox",
+      "name": "Sektorien tavoiteurat",
+      "description": "",
+      "properties": {
+        "invalid": "false"
+      }
+    },
+    {
+      "role": "combobox",
+      "name": "Päästöbudjetissa tarkastellaan ”Suorat päästöt” tarkoittaa tässä Hinku-laskentaa ilman hyvityksiä, ei kaikkia alueella syntyviä päästöjä. Näiden Excelien nollariveistä ei voida päätellä todellisia hyvityksiä. Hyvityslaskentaa ei ole käytettävissä tässä versiossa.",
+      "description": "",
+      "properties": {
+        "invalid": "false"
+      }
+    }
+  ],
+  "table_AX_excerpt": "- region \"Sektorien vuosittaiset toteumat, vieritettävä taulukko\":\n  - table \"Toteutuneet päästöt sektoreittain (kt CO₂e). Ei tietoa, jos vuodelta ei ole toteumaa.\":\n    - caption: Toteutuneet päästöt sektoreittain (kt CO₂e). Ei tietoa, jos vuodelta ei ole toteumaa.\n    - rowgroup:\n      - row \"Vuosi Kulutussähkö Sähkölämmitys Kaukolämpö Öljylämmitys Muu lämmitys Teollisuus Työkoneet Tieliikenne Raideliikenne Vesiliikenne Maatalous Jätteiden käsittely F-kaasut\":\n        - columnheader \"Vuosi\"\n        - columnheader \"Kulutussähkö\"\n        - columnheader \"Sähkölämmitys\"\n        - columnheader \"Kaukolämpö\"\n        - columnheader \"Öljylämmitys\"\n        - columnheader \"Muu lämmitys\"\n        - columnheader \"Teollisuus\"\n        - columnheader \"Työkoneet\"\n        - columnheader \"Tieliikenne\"\n        - columnheader \"Raideliikenne\"\n        - columnheader \"Vesiliikenne\"\n        - columnheader \"Maatalous\"\n        - columnheader \"Jätteiden käsittely\"\n        - columnheader \"F-kaasut\"\n    - rowgroup:\n      - row \"2007 10,9 13,0 1,5 5,4 3,0 3,1 7,4 31,1 0,0 0,7 9,2 5,6 3,1\":\n        - rowheader \"2007\"\n        - cell \"10,9\"\n        - cell \"13,0\"\n        - cell \"1,5\"\n        - cell \"5,4\"\n        - cell \"3,0\"\n        - cell \"3,1\"\n        - cell \"7,4\"\n        - cell \"31,1\"\n        - cell \"0,0\"\n        - cell \"0,7\"\n        - cell \"9,2\"\n        - cell \"5,6\"\n        - cell \"3,1\"\n      - row \"2008 8,6 9,6 1,8 3,5 2,9 2,5 7,9 29,3 0,0 0,6 9,0 5,4 3,3\":\n        - rowheader \"2008\"\n        - cell \"8,6\"\n        - cell \"9,6\"\n        - cell \"1,8\"\n        - cell \"3,5\"\n        - cell \"2,9\"\n        - cell \"2,5\"\n        - cell \"7,9\"\n        - cell \"29,3\"\n        - cell \"0,0\"\n        - cell \"0,6\"\n        - cell \"9,0\"\n        - cell \"5,4\"\n        - cell \"3,3\"\n      - row \"2009 9,3 11,2 1,3 3,6 3,2 1,8 6,8 28,9 0,0 0,7 8,9 5,5 3,5\":\n        - rowheader \"2009\"\n        - cell \"9,3\"\n        - cell \"11,2\"\n        - cell \"1,3\"\n        - cell \"3,6\"\n        - cell \"3,2\"\n        - cell \"1,8\"\n        - cell \"6,8\"\n        - cell \"28,9\"\n        - cell \"0,0\"\n        - cell \"0,7\"\n        - cell \"8,9\"\n        - cell \"5,5\"\n        - cell \"3,5\"\n      - row \"2010 12,1 14,9 1,9 3,7 3,3 2,3 7,1 30,0 0,0 0,7 9,1 6,2 3,4\":\n        - rowheader \"2010\"\n        - cell \"12,1\"\n        - cell \"14,9\"\n        - cell \"1,9\"\n        - cell \"3,7\"\n        - cell \"3,3\"\n        - cell \"2,3\"\n        - cell \"7,1\"\n        - cell \"30,0\"\n        - cell \"0,0\"\n        - cell \"0,7\"\n        - cell \"9,1\"\n        - cell \"6,2\"\n        - cell \"3,4\"\n      - row \"2011 9,5 12,6 3,5 2,9 2,8 1,9 7,1 29,9 0,0 0,6 8,8 6,4 3,4\":\n        - rowheader \"2011\"\n        - cell \"9,5\"\n        - cell \"12,6\"\n        - cell \"3,5\"\n        - cell \"2,9\"\n        - cell \"2,8\"\n        - cell \"1,9\"\n        - cell \"7,1\"\n        - cell \"29,9\"\n        - cell \"0,0\"\n        - cell \"0,6\"\n        - cell \"8,8\"\n        - cell \"6,4\"\n        - cell \"3,4\"\n      - row \"2012 6,8 8,5 3,6 3,1 3,2 1,9 7,8 30,4 0,0 0,6 8,7 7,2 3,1\":\n        - rowheader \"2012\"\n        - cell \"6,8\"\n        - cell \"8,5\"\n        - cell \"3,6\"\n        - cell \"3,1\"\n        - cell \"3,2\"\n        - cell \"1,9\"\n        - cell \"7,8\"\n        - cell \"30,4\"\n        - cell \"0,0\"\n        - cell \"0,6\"\n        - cell \"8,7\"\n        - cell \"7,2\"\n        - cell \"3,1\"\n      - row \"2013 8,0 9,9 2,6 2,6 3,1 2,0 7,2 30,5 0,0 0,7 9,0 6,9 3,1\":\n        - rowheader \"2013\"\n        - cell \"8,0\"\n        - cell \"9,9\"\n        - cell \"2,6\"\n        - cell \"2,6\"\n        - cell \"3,1\"\n        - cell \"2,0\"\n        - cell \"",
+  "excel": {
+    "headers": [
+      "Päästösektori",
+      "Toteuma 2007",
+      "Toteuma 2024",
+      "Muutos %",
+      "Budjetti 2026",
+      "Budjetti 2027",
+      "Tavoite 2030",
+      "Ero uraan 2024",
+      "Tila 2024"
+    ],
+    "rows": 15,
+    "frozen_header": "1",
+    "merged_cells": 0
+  },
+  "page_errors": []
+}

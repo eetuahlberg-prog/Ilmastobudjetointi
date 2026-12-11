@@ -1,5 +1,23 @@
 # Muutokset
 
+## Versio 1.2.1 – 11.12.2026
+
+- Asetusnäkymän responsiivisuus ja lomakekenttien kontrasti korjattu.
+- Virheviestit yhdistetty syöttökenttiin, onnistumisviestit ja esikatselut ilmoitetaan live-alueella.
+- Kohdistus palautuu tuonnin, kumoamisen, varmuuskopion palauttamisen ja muiden vahvistettujen aineistotoimintojen jälkeen.
+- Kaavioiden vuosittaiset sektoritoteumat saatavilla myös HTML-taulukkona.
+- Saavutettavuusseloste viimeistelty julkaisua varten ja arviointidokumentaatio päivitetty.
+- Päästöaineisto, laskentakaavat, liikennevaloraja, Excelin tuonti ja vienti sekä tunnukset ennallaan.
+
+## Versio 1.2 – 11.12.2026
+
+- Liikennevalojen keltainen raja on kiinteä 1 kt CO₂e:n ylitys.
+- Lähdetiedot tiivistetty ja yhteinen ilmastobudjetointimallin referenssi lisätty.
+- Google Fonts poistettu; käytetään Corbelia ja järjestelmäfontteja.
+- Käyttöohjeen fonttia suurennettu, alatunnisteeseen lisätty läpinäkyvä musta EU-tunnus, yhteystiedot ja versionumero.
+- Näppäimistökäyttöä, taulukkoja ja tulostuksen saavutettavuutta parannettu. README korjattu.
+- Päästötiedot, tavoitteet, laskentakaavat ja tuontitoiminnot ennallaan.
+
 ## Korjausversio 1.1 – 13.10.2026, Muu kunta Excel-tuonti
 
 - Muu kunta käyttää samaa Hinku-Excelin lukijaa kuin Pohjois-Karjalan kunnat. Kunnan nimi, sektorit ja aikasarja luetaan tiedostosta.
