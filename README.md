@@ -67,7 +67,9 @@ Julkaisu tapahtuu GitHub Pagesissa. Säilytä hakemistorakenne. Julkisen pääst
 
 ## Palaute ja saavutettavuus
 
-Eetu Ahlberg, Pohjois-Karjalan maakuntaliitto · [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi). Samasta osoitteesta voi kysyä työkalun käytöstä, antaa kehitysehdotuksia ja ilmoittaa saavutettavuuspuutteista. [Saavutettavuusseloste ja palaute](saavutettavuus.html). Tekninen itsearviointi ja havaitut korjaukset on dokumentoitu tiedostossa [SAAVUTETTAVUUSARVIOINTI.md](SAAVUTETTAVUUSARVIOINTI.md). Seloste perustuu itsearviointiin. Palvelun arvioidaan vastaavan suurilta osin saavutettavuusvaatimuksia; tiedostovientien saavutettavuus ja ruudunlukijoiden toimivuus kaikissa käyttötilanteissa eivät ole kattavasti varmistettuja. Seloste pidetään ajan tasalla.
+Käyttäjäpalaute ja kehitysehdotukset: [Webropol-palautekysely](https://link.webropolsurveys.com/S/7FD1600D7C5E4A76).
+
+Saavutettavuuspalaute: Eetu Ahlberg, Pohjois-Karjalan maakuntaliitto · [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi). [Saavutettavuusseloste ja saavutettavuuspalaute](saavutettavuus.html). Tekninen itsearviointi ja havaitut korjaukset on dokumentoitu tiedostossa [SAAVUTETTAVUUSARVIOINTI.md](SAAVUTETTAVUUSARVIOINTI.md). Seloste perustuu itsearviointiin. Palvelun arvioidaan vastaavan suurilta osin saavutettavuusvaatimuksia; tiedostovientien saavutettavuus ja ruudunlukijoiden toimivuus kaikissa käyttötilanteissa eivät ole kattavasti varmistettuja. Seloste pidetään ajan tasalla.
 
 ## Toteutus ja rahoitus
 
