@@ -1,5 +1,20 @@
 # Muutokset
 
+## Versio 1.2.3 – 14.12.2026
+
+- Ilmastobudjetin Matomo-tunnukseksi vahvistettiin 171. Pääsivu kirjaa yhden sivukäynnin latausta kohti ja ottaa käyttöön Matomon linkkiseurannan.
+- Seurannalle annetaan kiinteä sivuotsikko ja sivun osoite ilman kyselyparametreja ja ankkuria. Viittaavan sivun osoite jätetään pois.
+- Tietosuojaselostetta täydennettiin selaintallennuksen, Matomon, GitHub Pagesin ja palautekyselyn osalta. Selosteeseen lisättiin tietosuojavastaavan yhteystiedot ja linkit maakuntaliiton tietosuojatietoihin.
+- Päivitettiin versiotiedot, README ja testit. Paikallinen kehityspalvelin sekä tietosuoja- ja saavutettavuussivut jäävät seurannan ulkopuolelle.
+- Päästötiedot, laskenta, tallennus, raportit, tiedostotuonti ja -vienti säilyivät ennallaan.
+
+## Versio 1.2.2 – 14.12.2026
+
+- Lisätty Meitan Matomo-kävijäseuranta ja tietosuojasivu sekä linkki alatunnisteeseen.
+- Lisätty Webropol-palautekanava ja säilytetty saavutettavuuspalautteen sähköpostiosoite (14.12. palautepäivitys).
+- Päivitetty README, versiotiedot ja tekninen dokumentaatio.
+- Päästölaskenta, aineisto, tuonti ja vienti sekä paikallinen selaintallennus ennallaan.
+
 ## Versio 1.2.1 – 11.12.2026
 
 - Asetusnäkymän responsiivisuus ja lomakekenttien kontrasti korjattu.

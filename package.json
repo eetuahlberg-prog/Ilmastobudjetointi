@@ -1,10 +1,10 @@
 {
   "name": "pohjois-karjalan-ilmastobudjetti",
-  "version": "1.2.1",
+  "version": "1.2.3",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "node scripts/serve.mjs",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js tests/matomo.test.cjs"
   }
 }

@@ -1,6 +1,6 @@
 # Ilmastobudjetti
 
-**Versio 1.2.1** · Pohjois-Karjalan maakuntaliitto
+**Versio 1.2.3** · Pohjois-Karjalan maakuntaliitto
 
 [Avaa verkkotyökalu](https://eetuahlberg-prog.github.io/Ilmastobudjetointi/)
 
@@ -25,11 +25,11 @@ Työkalu käsittelee ilmastobudjetin päästöosuutta. Siinä ei kirjata toimenp
 
 ## Aineisto ja laskenta
 
-Lähde: [Suomen ympäristökeskus / Hiilineutraalisuomi](https://paastot.hiilineutraalisuomi.fi/), Hinku-laskenta ilman päästöhyvityksiä. Käytettävä yksikkö on kt CO₂e (kilotonnia hiilidioksidiekvivalenttia). Viimeisin toteumavuosi näkyy tuloksissa.
+Lähteenä on [Suomen ympäristökeskuksen Hinku-laskenta ilman päästöhyvityksiä](https://paastot.hiilineutraalisuomi.fi/). Käytettävä yksikkö on kt CO₂e (kilotonnia hiilidioksidiekvivalenttia). Viimeisin toteumavuosi näkyy tuloksissa.
 
-Päästöbudjetti muodostuu lähtövuoden tallennetusta päästötasosta ja käyttäjän määrittämästä lineaarisesta vähennyksestä tavoitevuoteen. Pohjois-Karjalan kuntien 65 prosentin oletus on tekninen lähtöasetus, ei vahvistettu kuntakohtainen tavoite. Maakunnan toteumat ja tavoiteurat lasketaan kuntien summana; muun kunnan aineisto ei sisälly maakuntasummaan. Lähteen kokonaispäästö ja sektorisumma voivat poiketa pyöristysten vuoksi. Laskenta säilyttää tämän eron. Tavoiteura on suunnittelu- ja seurantaväline, ei päästöennuste.
+Päästöbudjetti muodostuu lähtövuoden tallennetusta päästötasosta ja käyttäjän määrittämästä lineaarisesta vähennyksestä tavoitevuoteen. Pohjois-Karjalan kuntien oletusasetuksena on 65 prosentin päästövähennys. Tarkista kunkin kunnan päätetty tavoite erikseen. Maakunnan toteumat ja tavoiteurat lasketaan kuntien summana. Muun kunnan aineisto ei sisälly maakuntasummaan. Lähteen kokonaispäästö ja sektorisumma voivat poiketa pyöristysten vuoksi. Laskenta säilyttää tämän eron. Tavoiteuraa käytetään suunnitteluun ja seurantaan.
 
-Liikennevalot vertaavat viimeisimmän toteumavuoden päästöjä saman vuoden tavoiteuraan (myös sektoritavoitteiden vertailussa käytetään samaa rajaa):
+Liikennevalot vertaavat viimeisimmän toteumavuoden päästöjä saman vuoden tavoiteuraan. Sama raja koskee myös sektoritavoitteita.
 
 | Tila | Ehto |
 | --- | --- |
@@ -40,13 +40,29 @@ Liikennevalot vertaavat viimeisimmän toteumavuoden päästöjä saman vuoden ta
 
 ## Tietojen päivitys ja tallennus
 
-Lataa Syken päästöpalvelusta `.xlsx`-tiedosto valinnalla Hinku-laskenta ilman hyvityksiä. Työkalu lukee KHK-päästöt-välilehden. Pohjois-Karjalan kuntien aineistoja voi tuoda enintään 13 kerrallaan, muun kunnan aineistoja yhden kerrallaan. Tarkista esikatselu ennen hyväksymistä. Uuden päästöaineiston tuonti säilyttää tallennetun tavoiteuran; lähtötason voi tarvittaessa päivittää erikseen. Viimeisimmän lisäyksen tai tuonnin voi kumota.
+Lataa Syken päästöpalvelusta `.xlsx`-tiedosto valinnalla Hinku-laskenta ilman hyvityksiä. Työkalu lukee KHK-päästöt-välilehden. Pohjois-Karjalan kuntien aineistoja voi tuoda enintään 13 kerrallaan, muun kunnan aineistoja yhden kerrallaan. Tarkista esikatselu ennen hyväksymistä. Uuden päästöaineiston tuonti säilyttää tallennetun tavoiteuran. Lähtötason voi tarvittaessa päivittää erikseen. Viimeisimmän lisäyksen tai tuonnin voi kumota.
 
-Sivusto toimii selaimessa ilman kirjautumista tai sovelluksen omaa tietokantaa. Tuodut aineistot ja asetukset käsitellään selaimessa. Muutokset tallentuvat selaimen paikalliseen tallennustilaan eivätkä automaattisesti päivity julkiseen aineistoon. Lataa JSON-varmuuskopio ennen selaintietojen poistamista, laitteen tai verkkotunnuksen vaihtamista. Tarkista varmuuskopion sisältö ennen mahdollista julkaisua; se voi sisältää käyttäjän lisäämää aineistoa.
+Sivusto toimii selaimessa ilman kirjautumista tai sovelluksen omaa tietokantaa. Tuodut aineistot ja asetukset käsitellään selaimessa. Muutokset tallentuvat selaimen paikalliseen tallennustilaan eivätkä automaattisesti päivity julkiseen aineistoon. Lataa JSON-varmuuskopio ennen selaintietojen poistamista, laitteen tai verkkotunnuksen vaihtamista. Tarkista varmuuskopion sisältö ennen mahdollista julkaisua. Se voi sisältää käyttäjän lisäämää aineistoa.
+
+## Kävijäseuranta ja tietosuoja
+
+[Ilmastobudjetin tietosuojaseloste](tietosuoja.html) ja [maakuntaliiton tietosuojatiedot](https://www.pohjois-karjala.fi/tietosuoja/).
+
+Ilmastobudjetin Matomo-tunnus on **171**. Pääsivu lataa Meitan seurantakoodin osoitteesta `https://analytics.meitadev.fi/matomo.js`. Seurannan vastaanotto-osoite on `https://analytics.meitadev.fi/matomo.php`. Koodi kirjaa yhden sivukäynnin latausta kohti ja ottaa käyttöön Matomon ulkoisten linkkien ja tunnistettujen latauslinkkien seurannan. Työkalun välilehden vaihtaminen ei kirjaa uutta sivukäyntiä.
+
+Matomolle annetaan kiinteä otsikko **Ilmastobudjetti**. Sivun osoitteesta jätetään pois kyselyparametrit ja ankkuri. Viittaavan sivun osoitetta ei välitetä. Sovellus ei lisää seurantakutsuihin kuntaa, talousarviovuotta, laskentatietoja, käyttäjän tuomia tiedostoja tai niiden sisältöä. Laskenta ja tiedostoviennit toimivat myös seurannan ollessa estettynä.
+
+Seuranta käynnistyy pääsivun HTTPS-latauksessa. Paikallinen kehityspalvelin, tietosuojaseloste ja saavutettavuusseloste eivät lataa Matomoa. Sovelluksessa ei ole omaa evästebanneria. Seurantakoodi ei itsessään pyydä suostumusta eikä poista Matomon evästeitä käytöstä.
+
+### Julkaisun tarkistus
+
+1. Varmista Meitan ja maakuntaliiton tietosuojavastaavan kanssa, että IP-osoitteiden käsittely, evästeet, henkilötietojen käsittelyperuste, vastaanottajat, mahdolliset siirrot ja säilytysaika vastaavat julkaistua tietosuojakuvausta. Täydennä selostetta tarvittaessa. Jos suostumus tarvitaan, kytke seurannan käynnistys suostumuksenhallintaan ennen käyttöönottoa.
+2. Pura päivityspaketti ja kopioi sen sisältö GitHubin Ilmastobudjetointi-repositorion juureen. Jätä muut tiedostot paikoilleen. Säilytä kansiorakenne, olemassa oleva `CNAME`, `.nojekyll` ja Pages-asetukset. Julkaisuosoite näkyy kohdassa **Settings → Pages → Visit site**.
+3. Tarkista selaimen verkkopyynnöistä, että pääsivu lataa Meitan seurantakirjaston kerran, käyntipyyntö kohdistuu tunnukselle `idsite=171` ja käynti näkyy Ilmastobudjetin Matomo-raportissa. Tarkista toiminta myös seuranta estettynä.
 
 ## Tekninen rakenne ja ylläpito
 
-Työkalu on staattinen HTML-, CSS- ja JavaScript-sovellus. Ulkoasu on tiedostossa `assets/styles.css`. Corbel, Segoe UI ja Arial ovat laitteella olevia fontteja; fontteja ei ladata Google Fontsista. Erillistä typografia- tai teematiedostoa ei tarvita.
+Työkalu on staattinen HTML-, CSS- ja JavaScript-sovellus. Ulkoasu on tiedostossa `assets/styles.css`. Corbel, Segoe UI ja Arial ovat laitteella olevia fontteja. Sivusto ei lataa ulkoisia fontteja. Erillistä typografia- tai teematiedostoa ei tarvita.
 
 | Tiedosto tai kansio | Sisältö |
 | --- | --- |
@@ -60,16 +76,20 @@ Työkalu on staattinen HTML-, CSS- ja JavaScript-sovellus. Ulkoasu on tiedostoss
 | `vendor/` | Paikallinen JSZip 3.10.1 -kirjasto ja lisenssi |
 | `tests/`, `scripts/` | Automaattitestit ja paikallinen kehityspalvelin |
 | `saavutettavuus.html` | Saavutettavuusseloste ja palautekanava |
+| `tietosuoja.html` | Tietosuojaseloste ja kävijäseuranta |
+| `matomo.js` | Matomo-kävijäseurannan käynnistys, tunnus 171 |
 
 Paikalliseen testaukseen tarvitaan Node.js (suositus 20 tai uudempi). Käynnistä repositorion juuresta `npm run dev` ja avaa selaimessa `http://localhost:4173/`. Suorita automaattitestit komennolla `npm test`. Tiedostoja ei tarvitse kääntää eikä sovellus vaadi npm-riippuvuuksien asentamista. Älä avaa repositorion `index.html`-tiedostoa suoraan tiedostona, koska moduulit ja aineiston lataus tarvitsevat HTTP-palvelimen.
 
-Julkaisu tapahtuu GitHub Pagesissa. Säilytä hakemistorakenne. Julkisen päästöaineiston päivityksessä tarkistetaan ja korvataan `data/dataset.json`. Käyttäjien aiemmat paikalliset tiedot säilyvät selaimessa; uusi julkaistu aineisto voidaan ottaa käyttöön asetuksista. Muutokset kuvataan tiedostossa `CHANGELOG.md` ja testauksen rajaukset tiedostossa `TESTAUS.md`.
+Julkisen päästöaineiston päivityksessä tarkistetaan ja korvataan `data/dataset.json`. Käyttäjien aiemmat paikalliset tiedot säilyvät selaimessa. Uusi julkaistu aineisto voidaan ottaa käyttöön asetuksista. Muutokset kuvataan tiedostossa `CHANGELOG.md` ja testauksen rajaukset tiedostossa `TESTAUS.md`.
 
 ## Palaute ja saavutettavuus
 
-Käyttäjäpalaute ja kehitysehdotukset: [Webropol-palautekysely](https://link.webropolsurveys.com/S/7FD1600D7C5E4A76).
+Anna palautetta ja kehitysehdotuksia [Webropol-kyselyssä](https://link.webropolsurveys.com/S/7FD1600D7C5E4A76).
 
-Saavutettavuuspalaute: Eetu Ahlberg, Pohjois-Karjalan maakuntaliitto · [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi). [Saavutettavuusseloste ja saavutettavuuspalaute](saavutettavuus.html). Tekninen itsearviointi ja havaitut korjaukset on dokumentoitu tiedostossa [SAAVUTETTAVUUSARVIOINTI.md](SAAVUTETTAVUUSARVIOINTI.md). Seloste perustuu itsearviointiin. Palvelun arvioidaan vastaavan suurilta osin saavutettavuusvaatimuksia; tiedostovientien saavutettavuus ja ruudunlukijoiden toimivuus kaikissa käyttötilanteissa eivät ole kattavasti varmistettuja. Seloste pidetään ajan tasalla.
+Lue [saavutettavuusseloste](saavutettavuus.html). Voit antaa saavutettavuuspalautetta maakuntaliiton [Eetu Ahlbergille](mailto:eetu.ahlberg@pohjois-karjala.fi).
+
+Tekninen itsearviointi ja havaitut korjaukset on dokumentoitu tiedostossa [SAAVUTETTAVUUSARVIOINTI.md](SAAVUTETTAVUUSARVIOINTI.md). Seloste perustuu itsearviointiin. Palvelun arvioidaan vastaavan suurilta osin saavutettavuusvaatimuksia. Tiedostovientien saavutettavuus ja ruudunlukijoiden toimivuus kaikissa käyttötilanteissa eivät ole kattavasti varmistettuja. Seloste pidetään ajan tasalla.
 
 ## Toteutus ja rahoitus
 
